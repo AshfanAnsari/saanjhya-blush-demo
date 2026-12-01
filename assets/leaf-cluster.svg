@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="none" role="img" aria-label="Soft botanical leaf cluster">
+  <defs>
+    <filter id="soften" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="0.7"/>
+    </filter>
+    <g id="leaf-unit">
+      <path
+        fill="#a8bf92"
+        d="M600 24
+           C628 78 664 128 692 190
+           C716 244 734 306 738 374
+           C742 452 724 540 684 612
+           C660 656 632 692 600 716
+           C568 692 540 656 516 612
+           C476 540 458 452 462 374
+           C466 306 484 244 508 190
+           C536 128 572 78 600 24 Z"
+      />
+      <path
+        fill="#8fae77"
+        opacity="0.30"
+        d="M600 24 C628 78 664 128 692 190 C716 244 734 306 738 374 C742 452 724 540 684 612 C660 656 632 692 600 716 Z"
+      />
+      <g fill="none" stroke="#eef4e2" stroke-linecap="round" opacity="0.62">
+        <path d="M600 70 L600 742" stroke-width="9"/>
+        <path d="M600 190 C648 204 686 232 714 272" stroke-width="6"/>
+        <path d="M600 190 C552 204 514 232 486 272" stroke-width="6"/>
+        <path d="M600 318 C656 334 700 368 726 416" stroke-width="6"/>
+        <path d="M600 318 C544 334 500 368 474 416" stroke-width="6"/>
+        <path d="M600 448 C646 464 682 494 704 536" stroke-width="5"/>
+        <path d="M600 448 C554 464 518 494 496 536" stroke-width="5"/>
+        <path d="M600 566 C632 580 658 602 674 630" stroke-width="4"/>
+        <path d="M600 566 C568 580 542 602 526 630" stroke-width="4"/>
+      </g>
+      <path d="M600 716 L600 756" stroke="#a8bf92" stroke-width="11" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+
+  <g filter="url(#soften)">
+    <!-- Left broad leaf, angled from the shared base -->
+    <g transform="translate(342 812) rotate(-29) scale(0.94)">
+      <g transform="translate(-600 -756)">
+        <use href="#leaf-unit" opacity="0.82"/>
+      </g>
+    </g>
+
+    <!-- Right broad leaf, angled from the shared base -->
+    <g transform="translate(858 812) rotate(29) scale(0.94)">
+      <g transform="translate(-600 -756)">
+        <use href="#leaf-unit" opacity="0.82"/>
+      </g>
+    </g>
+
+    <!-- Centre upright leaf -->
+    <g transform="translate(0 58)">
+      <use href="#leaf-unit"/>
+    </g>
+  </g>
+</svg>
